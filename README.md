@@ -39,7 +39,7 @@ const christian = {
         "Artificial Intelligence",
         "Software Architecture",
         "Automating myself out of repetitive work",
-        "Making unnecessarily ambitious ideas work"
+        "Following curiosity down technical rabbit holes"
     ],
 
     dailyLoop: [
