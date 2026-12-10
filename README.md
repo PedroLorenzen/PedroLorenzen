@@ -32,29 +32,41 @@ The best days involve a bit of everything.
 ```typescript
 const christian = {
     role: "Technical Lead",
-    mindset: "Curiosity-driven engineering",
+    personality: "ENTJ",
+    mindset: "A healthy obsession with automation, rarely satisfied with the status quo",
 
     interests: [
         "Artificial Intelligence",
         "Software Architecture",
-        "Automation",
-        "System Integration"
+        "Automating myself out of repetitive work",
+        "Making unnecessarily ambitious ideas work"
     ],
 
     dailyLoop: [
         "Discover", "Prototype", "Present",
-        "Build", "Test", "Release"
+        "Build", "Test", "Release", "Repeat"
     ],
+
+    outsideTheIDE: {
+        spearfishing: "Hunting dinner in stealth mode",
+        fasting: "72h ambition, 48h reality",
+        kids: 2,
+        freeTime: undefined
+    },
 
     currentlyBuilding: "J.A.R.V.I.S.",
     favoriteQuestion: "Can we automate that?",
+
+    ambition: Infinity,
+    curiosity: Infinity,
+    sleep: "Deprecated",
     learning: true
 };
 ```
 
 <div align="center">
 
-*Less repetitive work. More interesting problems.*
+*Less repetitive work. More fun with the complicated stuff.*
 
 </div>
 
@@ -66,10 +78,11 @@ const christian = {
 
 ### AI, Automation & Integration
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Zoho](https://img.shields.io/badge/Zoho-E42527?style=for-the-badge&logo=zoho&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<img src="https://api.iconify.design/simple-icons/openai.svg?color=%23ffffff" width="48" height="48" alt="OpenAI" />
+<img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="48" height="48" alt="Claude" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" width="48" height="48" alt="n8n" />
+<img src="https://api.iconify.design/simple-icons/zoho.svg?color=%23E42527" width="48" height="48" alt="Zoho" />
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" height="48" alt="Postman" />
 
 ### Languages & Backend
 
@@ -81,14 +94,8 @@ const christian = {
 
 ### Infrastructure & DevOps
 
-<img src="https://skillicons.dev/icons?i=docker,github,githubactions,azure&theme=dark" />
-
-<br><br>
-
-![Coolify](https://img.shields.io/badge/Coolify-6366F1?style=flat-square)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![Zoho Vault](https://img.shields.io/badge/Zoho_Vault-DC2626?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-059669?style=flat-square)
+<img src="https://skillicons.dev/icons?i=docker,github,githubactions,azure&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original.svg" height="48" />
 
 ### Frontend
 
@@ -96,39 +103,22 @@ const christian = {
 
 ### Testing & Quality
 
-<img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" />
-
-<br><br>
-
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-45A1FF?style=flat-square)
-![API Testing](https://img.shields.io/badge/API_Testing-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" height="48" />
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" height="48" />
 
 </div>
 
 <details>
-<summary>🔍 <b>More than just technologies</b></summary>
+<summary>⚙️ <b>What's under the hood?</b></summary>
 <br>
 
-**Software Engineering**
-
-REST APIs, application architecture, authentication, authorization, input validation and system integration.
-
-**Automation**
-
-Business process automation, workflow design, CRM integrations and AI-assisted processes.
-
-**Infrastructure**
-
-Containerization, application hosting, deployment, CI/CD pipelines and credential management.
-
-**Quality Assurance**
-
-Unit testing, integration testing, API testing, version control and release workflows.
-
-**Technical Leadership**
-
-Technical standards, documentation, developer onboarding, technology evaluation and internal process improvements.
+- 🧩 **Engineering** — Curiosity meets problem-solving. Making things work well is where the fun begins.
+- 🤖 **Automation** — If I have to do it twice, I'll probably automate it.
+- 🧪 **Experimentation** — Build it, break it, learn from it.
+- 🛡️ **Quality** — Because "it works on my machine" isn't a release strategy.
+- 🚀 **Infrastructure** — Getting things out of localhost and into the real world.
+- 🧭 **Leadership** — Sharing knowledge, challenging assumptions and building better together.
 
 </details>
 
